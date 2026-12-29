@@ -105,9 +105,10 @@ Secure file management and sharing platform with digital signature. Backend API 
 
 ### ☁️ Certifications
 
+- **AWS Certified Cloud Practitioner** (November 2026)
 - AWS Academy Graduate – Cloud Architecting (May 2026)
-- AWS Cloud Practitioner Essentials (Apr 2026)
-- AWS Academy Graduate – Cloud Foundations (Jan 2026)
+- AWS Cloud Practitioner Essentials (April 2026)
+- AWS Academy Graduate – Cloud Foundations (January 2026)
 
 ---
 

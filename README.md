@@ -70,6 +70,12 @@ Secure file management and sharing platform with digital signature. Backend API 
 
 #### 💻 Software & Cloud
 
+- **[MLOps-Based Customer Purchase Prediction](https://github.com/warawafae/MLOps-Based-Customer-Purchase-Prediction)** (Nov 2026)
+
+  End-to-end MLOps platform for online purchase-intention prediction, featuring a reproducible DVC pipeline, automated data validation and model quality gates. Integrated MLflow for experiment tracking, model registry and controlled promotion/rollback. Developed a FastAPI prediction service containerized with Docker and deployed on AWS ECS/Fargate, with infrastructure provisioned using Terraform and CI/image publishing via GitHub Actions. Includes input drift detection, API health/latency checks and model performance monitoring.
+
+  `Python` `Scikit-learn` `DVC` `MLflow` `FastAPI` `Docker` `GitHub Actions` `AWS ECS/Fargate` `Terraform`
+
 - **[CollabYouth](https://github.com/ENSIAS-MEH/CollabYouth)** (May 2026)
   Full-stack collaborative platform for students and team management. CI/CD with GitHub Actions and Docker, automated deployment on Kubernetes, monitoring and alerting with Prometheus, Grafana and Alertmanager.
   `Java 21` `Spring Boot` `Next.js` `PostgreSQL` `Docker` `Kubernetes`
